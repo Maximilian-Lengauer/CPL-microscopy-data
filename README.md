@@ -15,6 +15,8 @@ Python code to analyze the image sequences in fluorescence data.
 
 IMPORTANT: The absolute path to the location folder ('Example data trimers') needs to be defined in the code before running.
 
+It automatically creates the sub-folder PROCESSED, if not yet existing, where the processed data is saved.
+
 When the variable save_plots is set to True (default), the analyzed data is saved as plots in automatically created sub-folders, otherwise the processed data is only saved as NPZ files.
 
 The algorithm runs through the following steps:
