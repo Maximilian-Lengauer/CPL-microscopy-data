@@ -3,12 +3,19 @@ Analysis example of fluorescence image sequences of 2D chiral nanoantennas, acqu
 
 The provided image data in the folder 'fluorescence data' was taken with the CPL-sensitive microscope, detecting two images of the field of view on separate sub-regions on the camera array, projected on left-circular (L) and right-circular (R) polarization.
 
-## fluorescence data 
-Contains 3 image sequences which were acquired sequentially at the same sample position:
-- LR.npz: Left-circular excitation at 5 mW excitation intensity
-- LRrot.npz: Right-circular excitation at 5 mW excitation intensity
-- hI.npz: Right-circular excitation at 50 mW excitation intensity
-- wl.npz: Single image taken without sample with white light illumination of the microscope; used to detect the L / R sub-regions on the camera array
+## Data download:
+
+https://doi.org/10.6084/m9.figshare.35188297
+
+This link contains the following data files:
+
+- fluorescence data: Folder containing 3 image sequences which were acquired sequentially at the same sample position:
+	- LR.npz: Left-circular excitation at 5 mW excitation intensity
+	- LRrot.npz: Right-circular excitation at 5 mW excitation intensity
+	- hI.npz: Right-circular excitation at 50 mW excitation intensity
+	- wl.npz: Single image taken without sample with white light illumination of the microscope; used to detect the L / R sub-regions on the camera array
+- SEM.png: Electron microscopy image of the same sample region
+- Coloc.svg: Colocalization of SEM image and detected emitters from the fluorescence signal. To open, the free software Inkscape can be used. The given emitter detections in the fluorescence image are the same as returned by the provided analysis code when executed with the default settings.
 
 ## Trimer analysis example.py 
 Python code to analyze the image sequences in fluorescence data. 
@@ -37,9 +44,3 @@ The algorithm runs through the following steps:
    	-  The photon number time trace of the LRrot sequence is saved as trace_photons_LRrot.npz, and the respective trace of g_lum as trace_g_LRrot.npz
     -  The photon number time trace of the hI sequence is saved as trace_photons_hI.npz, and the respective trace of g_lum as trace_g_hI.npz
     -  If save_plots is True, the photon number time traces, converted to photon flux, and the respective g_lum traces are saved as plots in the sub-folder 'Traces'
-
-## SEM.png 
-Electron microscopy image of the same sample region
-
-## Coloc.svg 
-Colocalization of SEM image and detected emitters from the fluorescence signal. To open, the free software Inkscape can be used. The given emitter detections in the fluorescence image are the same as returned by the provided analysis code when executed with the default settings.
