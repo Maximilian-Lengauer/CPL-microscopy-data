@@ -36,6 +36,8 @@ The algorithm runs through the following steps:
     -  The photon number time trace of hI.tif is saved as trace_photons_hI.npz, and the respective trace of g_lum as trace_g_hI.npz
     -  If save_plots is True, the photon number time traces, converted to photon flux, and the respective g_lum traces are saved as plots in the sub-folder 'Traces'
 
-SEM.png: Electron microscopy image of the same sample region
+## SEM.png 
+Electron microscopy image of the same sample region
 
-Coloc.svg: Colocalization of SEM image and detected emitters from the fluorescence signal. To open, the free software Inkscape can be used. The given emitter detections in the fluorescence image are the same as returned by the provided analysis code when executed with the default settings.
+## Coloc.svg 
+Colocalization of SEM image and detected emitters from the fluorescence signal. To open, the free software Inkscape can be used. The given emitter detections in the fluorescence image are the same as returned by the provided analysis code when executed with the default settings.
