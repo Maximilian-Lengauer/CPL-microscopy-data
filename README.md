@@ -36,7 +36,7 @@ The algorithm runs through the following steps:
 	- It saves the emitter coordinates in the L-window as pos_L.npz, and the coordinates in the R-window as pos_R.npz
  	- If save_plots is True, the integrated image sequence is saved as a detection.png, with the emitter coordinates indicated in both sub-windows
 	- If save_plots is True, the upper (L) sub-image is saved with the detected emitters indicated as detection (L window only).png; This image can be used for colocalization with the SEM image
- - It the n calculates the dissymmetry factors for emission (g_lum) and excitation (g_exc) for the detected emitters.
+ - It then calculates the dissymmetry factors for emission (g_lum) and excitation (g_exc) for the detected emitters.
  	- The g_lum values for the LR sequence and the LRrot sequence are saved as g_CPL_LR.npz and g_CPL_LRrot.npz, respectively. g_exc is saved as g_exc.npz
  	- If save_plots is True, The Gaussian fits for photon number estimation are saved in the sub-folder 'PSF fits'
   - It then calculates the time traces of photon number emission and respective g_lum values for all three image sequences
