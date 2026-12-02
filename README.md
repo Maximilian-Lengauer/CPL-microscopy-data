@@ -20,7 +20,7 @@ This link contains the following data files:
 ## Trimer analysis example.py 
 Python code to analyze the image sequences in fluorescence data. 
 
-IMPORTANT: The absolute path to the location folder ('Example data trimers') needs to be defined in the code before running.
+IMPORTANT: Download the data first, and define the absolute path to the extracted data folder ('Example data trimers') in the code before running.
 
 It automatically creates the sub-folder PROCESSED, if not yet existing, where the processed data is saved.
 
