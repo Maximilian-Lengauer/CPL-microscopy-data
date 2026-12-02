@@ -9,13 +9,13 @@ https://doi.org/10.6084/m9.figshare.35188297
 
 This link contains the following data files:
 
-- fluorescence data: Folder containing 3 image sequences which were acquired sequentially at the same sample position:
+- **fluorescence data**: Folder containing 3 image sequences which were acquired sequentially at the same sample position:
 	- LR.npz: Left-circular excitation at 5 mW excitation intensity
 	- LRrot.npz: Right-circular excitation at 5 mW excitation intensity
 	- hI.npz: Right-circular excitation at 50 mW excitation intensity
 	- wl.npz: Single image taken without sample with white light illumination of the microscope; used to detect the L / R sub-regions on the camera array
-- SEM.png: Electron microscopy image of the same sample region
-- Coloc.svg: Colocalization of SEM image and detected emitters from the fluorescence signal. To open, the free software Inkscape can be used. The given emitter detections in the fluorescence image are the same as returned by the provided analysis code when executed with the default settings.
+- **SEM.png**: Electron microscopy image of the same sample region
+- **Coloc.svg**: Colocalization of SEM image and detected emitters from the fluorescence signal. To open, the free software Inkscape can be used. The given emitter detections in the fluorescence image are the same as returned by the provided analysis code when executed with the default settings.
 
 ## Trimer analysis example.py 
 Python code to analyze the image sequences in fluorescence data. 
